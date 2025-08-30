@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DREAMZ GARDEN</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+body { font-family: 'Inter', sans-serif; margin:0; background:#F6F7FB; }
+nav { background:#fff; box-shadow:0 4px 24px rgba(17,24,39,0.06); padding:15px 50px; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:100; }
+nav a { margin:0 15px; text-decoration:none; color:#0F172A; font-weight:600; }
+.hero { min-height:90vh; display:flex; flex-direction:column; justify-content:center; align-items:center; position:relative; text-align:center; overflow:hidden; }
+.hero h1 { font-size:3rem; color:#6C5CE7; margin-bottom:10px; }
+.hero p { color:#6B7280; font-size:1.2rem; margin-bottom:20px; }
+.btn { padding:12px 25px; border-radius:12px; border:none; cursor:pointer; font-weight:600; transition:transform 0.2s; }
+.btn-primary { background:#6C5CE7; color:#fff; }
+.btn-primary:hover { transform:scale(1.05); }
+.btn-outline { background:#fff; border:2px solid #6C5CE7; color:#6C5CE7; }
+.btn-outline:hover { transform:scale(1.05); }
+.section { padding:60px 50px; max-width:1200px; margin:auto; }
+.cards { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+.card { background:#fff; padding:20px; border-radius:20px; box-shadow:0 4px 24px rgba(17,24,39,0.06); flex:1 1 250px; max-width:300px; text-align:center; transition:transform 0.2s; }
+.card:hover { transform:translateY(-5px); }
+.gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+.gallery img { width:100%; border-radius:20px; transition:transform 0.3s; }
+.gallery img:hover { transform:scale(1.05); }
+form input, form select, form textarea { width:100%; padding:10px; margin-bottom:15px; border-radius:10px; border:1px solid #E9EEF5; }
+form button { width:100%; padding:12px; border:none; border-radius:12px; background:#6C5CE7; color:#fff; font-weight:600; cursor:pointer; }
+.footer { background:#fff; text-align:center; padding:40px 20px; margin-top:50px; box-shadow:0 -4px 24px rgba(17,24,39,0.06); }
+.balloon { width:30px; height:40px; background:#6C5CE7; border-radius:50%; position:absolute; animation:float 5s ease-in-out infinite; }
+@keyframes float { 0% { transform:translateY(0);} 50% { transform:translateY(-20px);} 100% { transform:translateY(0);} }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div><strong>DREAMZ GARDEN</strong></div>
+  <div>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#booking">Booking</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>Celebrate Your Moments in Style</h1>
+  <p>The perfect lawn for weddings, parties, and special events in Dwarka, New Delhi</p>
+  <div>
+    <button class="btn btn-primary">Book Now</button>
+    <button class="btn btn-outline">View Packages</button>
+  </div>
+  <!-- Balloons -->
+  <div class="balloon" style="left:10%; animation-duration:4s;"></div>
+  <div class="balloon" style="left:80%; background:#22C55E; animation-duration:5s;"></div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="section">
+  <h2 style="text-align:center; color:#6C5CE7; margin-bottom:40px;">Our Services</h2>
+  <div class="cards">
+    <div class="card"><h3>Wedding Events</h3><p>Beautiful decoration and full planning.</p></div>
+    <div class="card"><h3>Birthday Parties</h3><p>Fun and memorable birthday celebrations.</p></div>
+    <div class="card"><h3>Corporate Events</h3><p>Professional event management for offices.</p></div>
+    <div class="card"><h3>Other Events</h3><p>Any kind of party you want to host.</p></div>
+  </div>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery" class="section">
+  <h2 style="text-align:center; color:#6C5CE7; margin-bottom:40px;">Gallery</h2>
+  <div class="gallery">
+    <img src="https://via.placeholder.com/400x300" alt="Gallery Image">
+    <img src="https://via.placeholder.com/400x300" alt="Gallery Image">
+    <img src="https://via.placeholder.com/400x300" alt="Gallery Image">
+    <img src="https://via.placeholder.com/400x300" alt="Gallery Image">
+  </div>
+</section>
+
+<!-- Booking Form Section -->
+<section id="booking" class="section">
+  <h2 style="text-align:center; color:#6C5CE7; margin-bottom:40px;">Booking Form</h2>
+  <form style="max-width:500px; margin:auto;">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="tel" placeholder="Phone" required>
+    <select required>
+      <option value="">Select Event Type</option>
+      <option>Wedding</option>
+      <option>Birthday</option>
+      <option>Corporate</option>
+      <option>Other</option>
+    </select>
+    <input type="date" required>
+    <textarea placeholder="Additional Details"></textarea>
+    <button type="submit">Submit Booking</button>
+  </form>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section">
+  <h2 style="text-align:center; color:#6C5CE7; margin-bottom:40px;">Contact Us</h2>
+  <p style="text-align:center;">Sector 23, Dwarka, New Delhi – 110077</p>
+  <p style="text-align:center;">Phone: 9811882207 | Owner: Anil Kumar</p>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  © 2025 DREAMZ GARDEN. All rights reserved.
+</footer>
+
+</body>
+</html>
